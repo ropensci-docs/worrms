@@ -1,0 +1,13 @@
+{
+  "commit": {
+    "commit": "c8f01032ea775f88643bcf86612b8e47b9ec1f6e",
+    "author": "bart-v <bartv@vliz.be>",
+    "time": "2026-12-26T16:43:47Z",
+    "files": 1,
+    "merge": false,
+    "message": "Bump version from 0.4.3 to 0.4.4"
+  },
+  "repo": "https://github.com/ropensci/worrms",
+  "pkg": "worrms",
+  "time": "2026-12-26T17:52:12Z"
+}
